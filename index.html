@@ -1,62 +1,216 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#170b2b"><title>OT7 UNIVERSE 💜</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d25">
+<title>OT7 UNIVERSE</title>
 <style>
-:root{--bg:#10091d;--panel:#211334;--panel2:#2d1945;--purple:#a879e8;--pink:#e4c7ff;--muted:#bda9d2}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#42205e 0,transparent 38%),radial-gradient(ellipse at 90% 35%,#26154a 0,transparent 35%),var(--bg);color:#fff;font:15px system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-header{padding:22px 18px 18px;background:linear-gradient(135deg,#31164b,#170d2a);border-bottom:1px solid #593b70;position:sticky;top:0;z-index:3}
-.brand{font-weight:900;letter-spacing:1.5px;font-size:21px;color:#f0d9ff}.tag{color:var(--muted);font-size:12px;margin-top:4px}
-.wrap{max-width:720px;margin:auto;padding:16px 14px 100px}.hero{padding:20px;border-radius:22px;background:linear-gradient(135deg,#4b2670,#211334 70%);border:1px solid #68448a;position:relative;overflow:hidden}
-.hero:after{content:"✦  ·  ✧     ✦       ·     ✧";position:absolute;right:10px;top:12px;color:#d9b9ff;opacity:.5;font-size:22px}
-h1{font-size:27px;margin:0 0 7px}.sub{color:#e1cbed;margin:0;font-size:13px}.pill{display:inline-block;border:1px solid #9569bd;color:#ecd9ff;border-radius:30px;padding:5px 10px;font-size:11px;margin-top:13px}
-.section{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px}.section h2{font-size:17px;margin:0}.muted{color:var(--muted);font-size:12px}
-.stories{display:flex;gap:13px;overflow:auto;padding:3px 0 8px}.story{min-width:65px;text-align:center;font-size:11px;color:#e7d9f2}.ring{width:55px;height:55px;border-radius:50%;padding:3px;margin:0 auto 6px;background:linear-gradient(135deg,#f0baff,#7540bd,#d5a4ff)}.ring span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#392052;font-size:24px}
-.card{background:linear-gradient(145deg,#28183b,#1d112d);border:1px solid #49315e;border-radius:18px;padding:15px;margin-bottom:13px}.row{display:flex;align-items:center;gap:10px}.avatar{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8d5ac0,#44205e);font-size:19px}.grow{flex:1}.name{font-weight:700}.small{font-size:11px;color:var(--muted)}.postart{margin:13px 0;border-radius:15px;padding:24px 12px;text-align:center;background:radial-gradient(circle at 50% 30%,#7849a0,#29143e 68%);border:1px solid #68448a}.postart strong{display:block;font-size:25px;color:#f1dcff}.postart span{color:#e3c8ff;font-size:12px}.actions{display:flex;gap:8px;margin-top:12px}.btn{border:1px solid #72518b;background:#3a2450;color:white;border-radius:12px;padding:9px 12px;font-weight:650;cursor:pointer}.btn.primary{background:#8755b5;border-color:#a77bd0}.btn:active{transform:scale(.98)}textarea,input,select{width:100%;background:#160d24;border:1px solid #62477a;color:white;border-radius:12px;padding:11px;font:inherit;margin:8px 0}textarea{min-height:75px;resize:vertical}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile{background:#2b1940;border:1px solid #54386c;border-radius:15px;padding:14px}.tile b{display:block;margin:5px 0}.member{font-size:25px}.bottom{position:fixed;bottom:0;left:0;right:0;background:#170d25ee;backdrop-filter:blur(12px);border-top:1px solid #503666;display:flex;justify-content:center;z-index:4}.nav{width:min(720px,100%);display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom))}.nav button{background:none;border:0;color:#cdb9df;font-size:10px;display:grid;gap:3px;justify-items:center;padding:4px;cursor:pointer}.nav button span{font-size:19px}.nav button.active{color:#f0d5ff}.hidden{display:none!important}.notice{color:#e9ceff;font-size:12px;margin-top:8px}.history li{margin:9px 0;color:#e6d8f0}.history b{color:#f0d6ff}.foot{text-align:center;color:#9c86b1;font-size:10px;margin:24px 0}
-</style></head>
+:root{--bg:#100a19;--panel:#21132f;--panel2:#2b1940;--line:#56376d;--lav:#d9b5ff;--pink:#f0c9e8;--text:#fff8ff;--muted:#c7b2d5;--accent:#a875d5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 15% -5%,#57316d 0,transparent 35%),radial-gradient(ellipse at 100% 35%,#34204c 0,transparent 34%),var(--bg);min-height:100vh}
+header{position:sticky;top:0;z-index:5;padding:15px 17px 13px;background:#170d25ed;backdrop-filter:blur(14px);border-bottom:1px solid #56376d;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:900;letter-spacing:1.2px;color:#f1dfff;font-size:19px}
+.tag{font-size:10px;color:#cdb4df;letter-spacing:1px;margin-top:3px}
+.headbtn{border:1px solid #684987;background:#2a1940;color:white;border-radius:13px;padding:9px 11px}
+main{max-width:760px;margin:auto;padding:16px 14px 100px}
+.hero{border:1px solid #8159a1;border-radius:23px;padding:22px 19px;background:radial-gradient(ellipse at 90% 0%,#70428f 0,transparent 45%),linear-gradient(135deg,#42235b,#20122e 72%);position:relative;overflow:hidden}
+.hero:after{content:"✦  ✧  ·  ✦";position:absolute;right:15px;top:15px;color:#f1d6ff;font-size:22px;opacity:.8}
+.eyebrow{font-size:10px;letter-spacing:1.8px;color:#e1c7f2}
+.hero h1{font-size:29px;line-height:1.1;margin:10px 0}
+.hero p{color:#e3d1ed;line-height:1.5;margin:0}
+.hero .tagline{display:inline-block;border:1px solid #a77ac7;border-radius:30px;padding:7px 11px;font-size:10px;margin-top:15px;color:#f0dcff}
+.section{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 12px}
+.section h2{font-size:17px;margin:0}
+.hint{font-size:11px;color:var(--muted)}
+.stories{display:flex;gap:13px;overflow:auto;padding:3px 0 9px}
+.story{min-width:64px;text-align:center;color:#e8d9f2;font-size:11px}
+.ring{width:57px;height:57px;padding:3px;margin:0 auto 6px;border-radius:50%;background:linear-gradient(140deg,#f2c7ec,#9e6ad0,#e2c1ff)}
+.ring span{height:100%;display:grid;place-items:center;border-radius:50%;background:#2b1940;font-size:23px}
+.card{background:linear-gradient(145deg,#29183b,#1b1028);border:1px solid #513468;border-radius:19px;padding:15px;margin-bottom:12px}
+.row{display:flex;align-items:center;gap:10px}
+.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#a875d5,#49245f);font-size:20px;flex-shrink:0}
+.grow{flex:1}
+.name{font-weight:750}
+.muted{font-size:11px;color:var(--muted)}
+.compose textarea,.field{width:100%;background:#160d22;border:1px solid #65447d;border-radius:13px;color:white;padding:12px;font:inherit;margin:12px 0 8px}
+.compose textarea{min-height:75px;resize:vertical}
+.btn{border:1px solid #75528e;border-radius:12px;background:#38234d;color:white;padding:9px 12px;font-weight:650;cursor:pointer}
+.primary{background:linear-gradient(135deg,#a56ed0,#70429b);border-color:#b98adf}
+.post-art{border-radius:15px;margin:13px 0;padding:24px 12px;text-align:center;background:radial-gradient(circle at 50% 35%,#8152a1,#321c49 72%);border:1px solid #79549a}
+.post-art b{display:block;font-size:25px;color:#f3ddff}
+.post-art span{font-size:12px;color:#e3c8f3}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:linear-gradient(145deg,#302044,#21132f);border:1px solid #56396e;border-radius:16px;padding:15px;text-align:left;color:white;cursor:pointer}
+.tile .emoji{font-size:25px}
+.tile b{display:block;margin:7px 0 3px}
+.tile small{color:var(--muted);line-height:1.4}
+.member{font-size:28px}
+.history{padding-left:18px}
+.history li{padding:8px 0;color:#e8d9f1}
+.history b{color:#f1d8ff}
+.navwrap{position:fixed;bottom:0;left:0;right:0;background:#170d25f2;backdrop-filter:blur(14px);border-top:1px solid #513466;z-index:6}
+.nav{max-width:760px;margin:auto;display:flex;justify-content:space-around;padding:8px 2px calc(8px + env(safe-area-inset-bottom))}
+.nav button{border:0;background:none;color:#cbb5dc;font-size:10px;display:grid;justify-items:center;gap:3px;padding:4px 5px;min-width:42px}
+.nav button span{font-size:19px}
+.nav button.active{color:#f3d7ff}
+.hidden{display:none!important}
+.foot{text-align:center;color:#a58db7;font-size:10px;padding:22px 5px}
+.note{font-size:11px;color:#d8bde9;margin-top:9px;line-height:1.45}
+.membergrid .tile{text-align:center}
+.lang{background:#28183b;color:#f4e8ff;border:1px solid #65447c;border-radius:10px;padding:7px}
+</style>
+</head>
 <body>
-<header><div class="brand">💜 OT7 UNIVERSE</div><div class="tag">ONE FANDOM · ONE UNIVERSE · SEVEN STARS</div></header>
-<main class="wrap">
-<section class="hero"><h1>Your purple home, ARMY.</h1><p class="sub">Meet friends, celebrate seven stars and keep BTS memories close.</p><span class="pill">UNOFFICIAL FAN-MADE COMMUNITY CONCEPT</span></section>
-<section id="home">
-<div class="section"><h2>ARMY Stories</h2><span class="muted">Your universe today</span></div>
-<div class="stories">
-<div class="story" onclick="alert('Story creation preview 💜')"><div class="ring"><span>＋</span></div>Your story</div>
-<div class="story"><div class="ring"><span>🐨</span></div>Namjoon</div><div class="story"><div class="ring"><span>🐹</span></div>Jin</div><div class="story"><div class="ring"><span>🐱</span></div>Yoongi</div><div class="story"><div class="ring"><span>🐿️</span></div>Hobi</div><div class="story"><div class="ring"><span>🐥</span></div>Jimin</div><div class="story"><div class="ring"><span>🐻</span></div>V</div><div class="story"><div class="ring"><span>🐰</span></div>JK</div>
+<header>
+<div>
+<div class="brand">💜 OT7 UNIVERSE</div>
+<div class="tag">ONE FANDOM · ONE UNIVERSE · SEVEN STARS</div>
 </div>
-<div class="section"><h2>ARMY Feed</h2><span class="muted">Community</span></div>
-<div class="card"><div class="row"><div class="avatar">💜</div><div class="grow"><div class="name">Your ARMY space</div><div class="small">Share a thought with the universe</div></div></div>
-<textarea id="postText" placeholder="What's on your mind, ARMY?"></textarea><button class="btn primary" onclick="addPost()">Share post</button><div id="postNotice" class="notice"></div></div>
-<div id="feed"><article class="card"><div class="row"><div class="avatar">🌌</div><div class="grow"><div class="name">OT7 Forever</div><div class="small">Fan community · Sample post</div></div></div><div class="postart"><strong>BTS ♡ ARMY</strong><span>Seven together, forever. 💜</span></div><div>Wherever we are in the world, seven stars connect us.</div><div class="actions"><button class="btn" onclick="like(this)">♡ Like</button><button class="btn" onclick="alert('Comments preview')">Comment</button><button class="btn" onclick="alert('Share preview')">Share</button></div></article></div>
+<button class="headbtn" onclick="showTab('profile')">☺</button>
+</header>
+<main>
+<section id="home">
+<div class="hero">
+<div class="eyebrow">WELCOME HOME, ARMY</div>
+<h1>Your purple universe<br>starts here.</h1>
+<p>Meet friends, celebrate seven stars and keep your favourite BTS memories close.</p>
+<span class="tagline">UNOFFICIAL FAN-MADE COMMUNITY</span>
+</div>
+<div class="section"><h2>ARMY Stories</h2><span class="hint">A little moment from everywhere</span></div>
+<div class="stories">
+<div class="story" onclick="alert('Story composer preview. Sign-in and media upload will be added in a later build.')"><div class="ring"><span>＋</span></div>Your story</div>
+<div class="story"><div class="ring"><span>🐨</span></div>Namjoon</div>
+<div class="story"><div class="ring"><span>🐹</span></div>Jin</div>
+<div class="story"><div class="ring"><span>🐱</span></div>Yoongi</div>
+<div class="story"><div class="ring"><span>🐿️</span></div>Hobi</div>
+<div class="story"><div class="ring"><span>🐥</span></div>Jimin</div>
+<div class="story"><div class="ring"><span>🐻</span></div>V</div>
+<div class="story"><div class="ring"><span>🐰</span></div>JK</div>
+</div>
+<div class="section"><h2>ARMY Feed</h2><span class="hint">Community moments</span></div>
+<div class="card compose">
+<div class="row"><div class="avatar">💜</div><div><div class="name">Your ARMY space</div><div class="muted">Share a thought with the universe</div></div></div>
+<textarea id="postText" placeholder="What's on your mind, ARMY?"></textarea>
+<button class="btn primary" onclick="addPost()">Share post</button>
+<div class="note" id="postNote">Demo mode: posts appear on this screen only.</div>
+</div>
+<div id="feed">
+<article class="card">
+<div class="row"><div class="avatar">🌌</div><div class="grow"><div class="name">OT7 Forever</div><div class="muted">Community welcome post · Sample</div></div><span class="muted">✦</span></div>
+<div class="post-art"><b>BTS ♡ ARMY</b><span>Seven together, forever. 💜</span></div>
+<div>Wherever we are in the world, seven stars connect us.</div>
+<div class="actions">
+<button class="btn" onclick="like(this)">♡ Like</button>
+<button class="btn" onclick="alert('Comments will be available when community accounts are added.')">Comment</button>
+<button class="btn" onclick="alert('Share this website link with your ARMY friends!')">Share</button>
+</div>
+</article>
+</div>
 </section>
-<section id="explore" class="hidden"><div class="section"><h2>Explore the Universe</h2></div><div class="grid"><div class="tile">🎨<b>Fan art</b><span class="muted">Creative ARMY posts</span></div><div class="tile">📸<b>Memories</b><span class="muted">Share your moments</span></div><div class="tile">🌍<b>Worldwide ARMY</b><span class="muted">Discover communities</span></div><div class="tile">💬<b>Discussions</b><span class="muted">Talk about BTS</span></div></div></section>
-<section id="groups" class="hidden"><div class="section"><h2>Find your ARMY family</h2></div><div id="groupList"></div></section>
-<section id="bts" class="hidden"><div class="section"><h2>Meet the seven</h2></div><div class="grid" id="members"></div><div class="card" id="memberInfo">Choose a member to explore their profile section.</div></section>
-<section id="history" class="hidden"><div class="section"><h2>BTS Memory Universe</h2><span class="muted">Starter timeline</span></div><div class="card"><p class="muted">A growing guide for new and longtime ARMYs. Dates and media will be verified before the full archive is published.</p><ul class="history"><li><b>2013</b> — BTS debut and early releases</li><li><b>2014</b> — Early albums and first fan milestones</li><li><b>2015–2016</b> — The HYYH era and WINGS</li><li><b>2017–2019</b> — Global expansion and LOVE YOURSELF / MAP OF THE SOUL eras</li><li><b>2020–2021</b> — Dynamite, BE and Butter era</li><li><b>2022–2024</b> — Proof, solo projects and member milestones</li><li><b>2025–2026</b> — New chapters and verified updates to be added</li></ul></div></section>
-<section id="music" class="hidden"><div class="section"><h2>BTS Music Library</h2></div><div class="card">Explore albums and songs through official listening services. This fan prototype does not host or play copyrighted recordings.</div><div class="grid"><div class="tile">🎧<b>Albums</b><span class="muted">Discography guide</span></div><div class="tile">▶️<b>Music videos</b><span class="muted">Official video links</span></div><div class="tile">🎼<b>Song stories</b><span class="muted">Credits and meanings</span></div><div class="tile">💿<b>Era guide</b><span class="muted">Explore each chapter</span></div></div></section>
-<section id="profile" class="hidden"><div class="section"><h2>Your ARMY profile</h2></div><div class="card"><div class="avatar" style="width:65px;height:65px;font-size:30px;margin:auto">💜</div><h2 style="text-align:center">New ARMY</h2><p class="muted" style="text-align:center">Your profile preview</p><label class="muted">Display name</label><input placeholder="Your ARMY name"><label class="muted">Choose your bias</label><select><option>OT7</option><option>RM</option><option>Jin</option><option>SUGA</option><option>j-hope</option><option>Jimin</option><option>V</option><option>Jung Kook</option></select><button class="btn primary" onclick="alert('Profile preview saved on this screen only.')">Save preview</button></div></section>
-<div class="foot">OT7 UNIVERSE · FAN-MADE CONCEPT · NOT AFFILIATED WITH BTS OR BIGHIT MUSIC</div>
+<section id="explore" class="hidden">
+<div class="section"><h2>Explore the Universe</h2><span class="hint">Find your corner</span></div>
+<div class="grid">
+<div class="tile"><span class="emoji">🎨</span><b>Fan creativity</b><small>Art, edits and fan projects</small></div>
+<div class="tile"><span class="emoji">🌍</span><b>ARMY worldwide</b><small>Discover fan communities</small></div>
+<div class="tile"><span class="emoji">📸</span><b>Photo moments</b><small>Community memories</small></div>
+<div class="tile"><span class="emoji">💬</span><b>Discussions</b><small>Talk about eras and releases</small></div>
+</div>
+</section>
+<section id="groups" class="hidden">
+<div class="section"><h2>Find your ARMY family</h2><span class="hint">Sample groups</span></div>
+<div id="groupList"></div>
+<p class="note">Joining groups and group messaging require member accounts; these are preview controls.</p>
+</section>
+<section id="bts" class="hidden">
+<div class="section"><h2>Meet the seven</h2><span class="hint">OT7 always</span></div>
+<div class="grid membergrid" id="members"></div>
+<div class="card" id="memberInfo">Choose a member to see their profile section.</div>
+</section>
+<section id="history" class="hidden">
+<div class="section"><h2>BTS Memory Universe</h2><span class="hint">Starter timeline</span></div>
+<div class="card">
+<p class="muted">A growing guide for new and longtime ARMYs. Detailed dates, credits and links will be checked before adding them.</p>
+<ul class="history">
+<li><b>2013</b> — BTS debut and early releases</li>
+<li><b>2014</b> — Early albums and first milestones</li>
+<li><b>2015–2016</b> — The HYYH era and WINGS</li>
+<li><b>2017–2019</b> — LOVE YOURSELF and MAP OF THE SOUL eras</li>
+<li><b>2020–2021</b> — Dynamite, BE and Butter era</li>
+<li><b>2022–2024</b> — Proof and members’ solo projects</li>
+<li><b>2025 onward</b> — New chapters and verified updates to be added</li>
+</ul>
+</div>
+</section>
+<section id="music" class="hidden">
+<div class="section"><h2>BTS Music Universe</h2><span class="hint">Listen through official sources</span></div>
+<div class="grid">
+<div class="tile">💿<b>Albums</b><small>Explore the discography</small></div>
+<div class="tile">🎬<b>Music videos</b><small>Official video links</small></div>
+<div class="tile">🎼<b>Song stories</b><small>Credits and meanings</small></div>
+<div class="tile">✨<b>Era guide</b><small>Discover each chapter</small></div>
+</div>
+<div class="card note">This fan prototype does not host copyrighted recordings or lyrics. Official listening links can be added in a future update.</div>
+</section>
+<section id="profile" class="hidden">
+<div class="section"><h2>Your ARMY profile</h2><span class="hint">Profile preview</span></div>
+<div class="card">
+<div class="avatar" style="width:66px;height:66px;font-size:30px;margin:auto">💜</div>
+<h2 style="text-align:center">New ARMY</h2>
+<p class="muted" style="text-align:center">Your universe profile preview</p>
+<label class="muted">Display name</label>
+<input class="field" placeholder="Your ARMY name">
+<label class="muted">Choose your bias</label>
+<select class="field">
+<option>OT7</option><option>RM</option><option>Jin</option><option>SUGA</option><option>j-hope</option><option>Jimin</option><option>V</option><option>Jung Kook</option>
+</select>
+<label class="muted">Language</label>
+<select class="field">
+<option>English</option><option>हिन्दी</option><option>한국어</option><option>বাংলা</option><option>Español</option><option>日本語</option><option>العربية</option>
+</select>
+<button class="btn primary" onclick="alert('Profile preview only. Real account creation will be added with secure authentication.')">Save preview</button>
+<p class="note">Real sign-in, translation and profile sync are planned for a later development phase.</p>
+</div>
+</section>
+<div class="foot">OT7 UNIVERSE · UNOFFICIAL FAN-MADE PROJECT · NOT AFFILIATED WITH BTS OR BIGHIT MUSIC</div>
 </main>
-<nav class="bottom"><div class="nav">
-<button class="active" data-tab="home" onclick="showTab('home',this)"><span>⌂</span>Home</button>
-<button data-tab="explore" onclick="showTab('explore',this)"><span>✧</span>Explore</button>
-<button data-tab="groups" onclick="showTab('groups',this)"><span>♧</span>Groups</button>
-<button data-tab="bts" onclick="showTab('bts',this)"><span>♡</span>BTS</button>
-<button data-tab="history" onclick="showTab('history',this)"><span>✦</span>History</button>
-<button data-tab="music" onclick="showTab('music',this)"><span>♫</span>Music</button>
-<button data-tab="profile" onclick="showTab('profile',this)"><span>☺</span>Me</button>
-</div></nav>
- <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> 
+<nav class="navwrap">
+<div class="nav">
+<button class="active" onclick="showTab('home',this)"><span>⌂</span>Home</button>
+<button onclick="showTab('explore',this)"><span>✧</span>Explore</button>
+<button onclick="showTab('groups',this)"><span>♧</span>Groups</button>
+<button onclick="showTab('bts',this)"><span>♡</span>BTS</button>
+<button onclick="showTab('history',this)"><span>✦</span>History</button>
+<button onclick="showTab('music',this)"><span>♫</span>Music</button>
+<button onclick="showTab('profile',this)"><span>☺</span>Me</button>
+</div>
+</nav>
 <script>
- const SUPABASE_URL = "https://xliizhmpznqqhkizfeou.supabase.co/rest/v1/";
-const SUPABASE_KEY = "sb_publishable_x-bKtR3NdlLH4gFdxVKGig_sgwjtOTm";
-const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);   
-function showTab(id,btn){document.querySelectorAll('main section[id]').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo(0,0)}
-function addPost(){let t=document.getElementById('postText'),v=t.value.trim();if(!v){document.getElementById('postNotice').textContent='Write something first 💜';return}let a=document.createElement('article');a.className='card';a.innerHTML='<div class="row"><div class="avatar">💜</div><div><b>New ARMY</b><div class="small">Just now · Local demo</div></div></div>';let p=document.createElement('p');p.textContent=v;a.appendChild(p);document.getElementById('feed').prepend(a);t.value='';document.getElementById('postNotice').textContent='Your demo post was added on this device.'}
+function showTab(id,btn){
+document.querySelectorAll('main section[id]').forEach(s=>s.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+if(btn)btn.classList.add('active');
+else document.querySelectorAll('.nav button').forEach(b=>{if(b.textContent.includes('Me'))b.classList.add('active')});
+window.scrollTo(0,0)
+}
+function addPost(){
+const t=document.getElementById('postText'),v=t.value.trim();
+if(!v){document.getElementById('postNote').textContent='Write a message first 💜';return}
+const a=document.createElement('article');a.className='card';
+const top=document.createElement('div');top.className='row';
+top.innerHTML='<div class="avatar">💜</div><div><div class="name">New ARMY</div><div class="muted">Just now · Local preview</div></div>';
+const p=document.createElement('p');p.textContent=v;
+a.append(top,p);document.getElementById('feed').prepend(a);t.value='';
+document.getElementById('postNote').textContent='Your demo post was added on this screen.'
+}
 function like(b){b.textContent=b.textContent.includes('Liked')?'♡ Like':'💜 Liked'}
-const groups=[['💜','OT7 Forever','For fans of all seven members'],['🌞','Hobi Sunshine Club','Celebrate j-hope'],['🇮🇳','Indian ARMY','Connect with Indian ARMYs'],['📸','BTS Old Memories','Share favourite memories']];
-document.getElementById('groupList').innerHTML=groups.map(g=>`<div class="card"><div class="row"><div class="avatar">${g[0]}</div><div class="grow"><b>${g[1]}</b><div class="small">${g[2]}</div></div><button class="btn" onclick="this.textContent=this.textContent==='Join'?'Joined ✓':'Join'">Join</button></div></div>`).join('');
+const groups=[['💜','OT7 Forever','For fans of all seven members'],['🌞','Hobi Sunshine Club','Celebrate j-hope'],['🇮🇳','Indian ARMY','Connect with Indian ARMY'],['📸','BTS Old Memories','Share favourite fan memories']];
+document.getElementById('groupList').innerHTML=groups.map(g=>`<div class="card"><div class="row"><div class="avatar">${g[0]}</div><div class="grow"><b>${g[1]}</b><div class="muted">${g[2]}</div></div><button class="btn" onclick="this.textContent=this.textContent==='Join'?'Joined ✓':'Join'">Join</button></div></div>`).join('');
 const members=[['🐨','RM'],['🐹','Jin'],['🐱','SUGA'],['🐿️','j-hope'],['🐥','Jimin'],['🐻','V'],['🐰','Jung Kook'],['💜','OT7']];
-document.getElementById('members').innerHTML=members.map(m=>`<button class="tile" onclick="document.getElementById('memberInfo').textContent='${m[1]} profile section — biography, discography and verified updates will be added here.'"><span class="member">${m[0]}</span><b>${m[1]}</b></button>`).join('');
-</script></body></html>
+document.getElementById('members').innerHTML=members.map(m=>`<button class="tile" onclick="document.getElementById('memberInfo').textContent='${m[1]} — member profile, discography and verified updates will be added here.'"><span class="member">${m[0]}</span><b>${m[1]}</b></button>`).join('');
+</script>
+</body>
+</html>
