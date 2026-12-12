@@ -52,12 +52,37 @@ main{max-width:760px;margin:auto;padding:16px 14px 100px}.hero{border:1px solid 
   <p class="auth-warning" id="authMessage">Preview only: login/signup is not connected yet. Don't enter a real password. No details are sent or saved.</p>
  </div>
 </div>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 let authMode="login";
 function openAuth(){document.getElementById("authBackdrop").classList.add("show")}
 function closeAuth(){document.getElementById("authBackdrop").classList.remove("show")}
 function setAuthMode(mode){authMode=mode;document.getElementById("authTitle").textContent=mode==="login"?"Welcome back, ARMY!":"Join the Universe, ARMY!";document.getElementById("authSubmit").textContent=mode==="login"?"Login":"Create account";document.getElementById("loginTab").classList.toggle("primary",mode==="login");document.getElementById("signupTab").classList.toggle("primary",mode==="signup");document.getElementById("authMessage").textContent="Preview only: login/signup is not connected yet. Don't enter a real password. No details are sent or saved."}
-function previewAuth(event){event.preventDefault();document.getElementById("authMessage").textContent="This is only a design preview. Account creation is not active yet."}
+async function previewAuth(event) {
+  event.preventDefault();
+
+  const email = document.getElementById("authEmail").value;
+  const password = document.getElementById("authPassword").value;
+  const message = document.getElementById("authMessage");
+
+  message.textContent = "Please wait...";
+
+  let result;
+
+  if (authMode === "signup") {
+    result = await supabase.auth.signUp({ email, password });
+  } else {
+    result = await supabase.auth.signInWithPassword({ email, password });
+  }
+
+  if (result.error) {
+    message.textContent = result.error.message;
+  } else {
+    message.textContent = authMode === "signup"
+      ? "Signup successful! Check your email."
+      : "Login successful! 💜";
+  }
+}
 function showTab(id,btn){document.querySelectorAll('main section[id]').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');else document.querySelectorAll('.nav button').forEach(b=>{if(b.textContent.includes('Me'))b.classList.add('active')});window.scrollTo(0,0)}
 function addPost(){const t=document.getElementById('postText'),v=t.value.trim();if(!v){document.getElementById('postNote').textContent='Write a message first 💜';return}const a=document.createElement('article');a.className='card';const top=document.createElement('div');top.className='row';top.innerHTML='<div class="avatar">💜</div><div><div class="name">New ARMY</div><div class="muted">Just now · Local preview</div></div>';const p=document.createElement('p');p.textContent=v;a.append(top,p);document.getElementById('feed').prepend(a);t.value='';document.getElementById('postNote').textContent='Your demo post was added on this screen.'}
 function like(b){b.textContent=b.textContent.includes('Liked')?'♡ Like':'💜 Liked'}
@@ -65,4 +90,12 @@ const groups=[['💜','OT7 Forever','For fans of all seven members'],['🌞','Ho
 document.getElementById('groupList').innerHTML=groups.map(g=>`<div class="card"><div class="row"><div class="avatar">${g[0]}</div><div class="grow"><b>${g[1]}</b><div class="muted">${g[2]}</div></div><button class="btn" onclick="this.textContent=this.textContent==='Join'?'Joined ✓':'Join'">Join</button></div></div>`).join('');
 const members=[['🐨','RM'],['🐹','Jin'],['🐱','SUGA'],['🐿️','j-hope'],['🐥','Jimin'],['🐻','V'],['🐰','Jung Kook'],['💜','OT7']];
 document.getElementById('members').innerHTML=members.map(m=>`<button class="tile" onclick="document.getElementById('memberInfo').textContent='${m[1]} — member profile, discography and verified updates will be added here.'"><span class="member">${m[0]}</span><b>${m[1]}</b></button>`).join('');
+const SUPABASE_URL = "https://xliizhmpznqqhkizfeou.supabase.co";
+const SUPABASE_KEY = "sb_publishable_x-bKtR3NdlLH4gFdxVKGig_sgwjtOTm";
+
+const supabase = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 </script></body></html>
+
